@@ -406,10 +406,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection"
-    },
-    {
       "kind": "paper",
       "title": "Flownomaly: Single-Step Conditional-Mean Recovery for Few-Shot Anomaly Detection"
     },
@@ -1404,6 +1400,10 @@
     {
       "kind": "paper",
       "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
