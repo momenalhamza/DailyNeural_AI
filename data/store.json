@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.18874",
     "2610.18871",
     "2610.18869",
     "2610.18868",
@@ -249,7 +248,8 @@
     "2611.34920",
     "2611.34899",
     "2611.34894",
-    "2611.34887"
+    "2611.34887",
+    "2611.34881"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox"
-    },
     {
       "kind": "paper",
       "title": "Retriever-Free Retrieval: Navigating Documents with Decision Models"
@@ -1404,6 +1400,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors"
     }
   ]
 }
