@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.18869",
     "2610.18868",
     "2610.18863",
     "2610.18862",
@@ -249,7 +248,8 @@
     "2611.34894",
     "2611.34887",
     "2611.34881",
-    "2611.34875"
+    "2611.34875",
+    "2611.34870"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Center-of-Mass Interpretation of Evolution Strategies"
-    },
     {
       "kind": "paper",
       "title": "Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling"
@@ -1404,6 +1400,10 @@
     {
       "kind": "paper",
       "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"
+    },
+    {
+      "kind": "paper",
+      "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
     }
   ]
 }
