@@ -407,10 +407,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Flownomaly: Single-Step Conditional-Mean Recovery for Few-Shot Anomaly Detection"
-    },
-    {
-      "kind": "paper",
       "title": "Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox"
     },
     {
@@ -1400,6 +1396,10 @@
     {
       "kind": "paper",
       "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
