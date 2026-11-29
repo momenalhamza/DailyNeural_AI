@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.20607",
     "2610.20597",
     "2610.20588",
     "2610.20587",
@@ -249,7 +248,8 @@
     "2611.34868",
     "2611.34864",
     "2611.34863",
-    "2611.34862"
+    "2611.34862",
+    "2611.34859"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care"
-    },
     {
       "kind": "explain",
       "title": "Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction"
@@ -1404,6 +1400,10 @@
     {
       "kind": "paper",
       "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
+    },
+    {
+      "kind": "explain",
+      "title": "Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines"
     }
   ]
 }
