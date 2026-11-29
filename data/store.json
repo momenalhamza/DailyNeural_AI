@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.20606",
     "2610.20607",
     "2610.20597",
     "2610.20588",
@@ -249,7 +248,8 @@
     "2611.34870",
     "2611.34868",
     "2611.34864",
-    "2611.34863"
+    "2611.34863",
+    "2611.34862"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "On the stability of learning"
-    },
     {
       "kind": "paper",
       "title": "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care"
@@ -1404,6 +1400,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
     }
   ]
 }
