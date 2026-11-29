@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.18863",
     "2610.18862",
     "2610.20606",
     "2610.20607",
@@ -249,7 +248,8 @@
     "2611.34881",
     "2611.34875",
     "2611.34870",
-    "2611.34868"
+    "2611.34868",
+    "2611.34864"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "news",
       "title": "Industrial Intelligence: The next growth opportunity for manufacturing"
@@ -1404,6 +1400,10 @@
     {
       "kind": "paper",
       "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom"
+    },
+    {
+      "kind": "paper",
+      "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies"
     }
   ]
 }
