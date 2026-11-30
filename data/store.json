@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.20586",
     "2610.20585",
     "2610.22372",
     "2610.22367",
@@ -249,7 +248,8 @@
     "2611.34859",
     "2611.34858",
     "2611.34852",
-    "2611.34848"
+    "2611.34848",
+    "2611.34843"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -405,10 +405,6 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Pairing industrial AI autonomy and human control"
-    },
     {
       "kind": "paper",
       "title": "When Should We Intervene at Test Time?"
@@ -1404,6 +1400,10 @@
     {
       "kind": "paper",
       "title": "Put the World Back: Timestamps Matter in Time Series Reasoning"
+    },
+    {
+      "kind": "paper",
+      "title": "Probing Visual Idiosyncrasies in Text-to-Image Models"
     }
   ]
 }
