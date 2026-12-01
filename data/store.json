@@ -408,10 +408,6 @@
   "history": [
     {
       "kind": "news",
-      "title": "We urgently need to monitor AI agents’ actions in real time"
-    },
-    {
-      "kind": "news",
       "title": "Creating AI value with enterprise context"
     },
     {
@@ -1405,6 +1401,10 @@
     {
       "kind": "paper",
       "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
