@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22353",
     "2610.22350",
     "2610.22344",
     "2610.22343",
@@ -249,7 +248,8 @@
     "2611.37953",
     "2611.39855",
     "2611.41087",
-    "2611.41712"
+    "2611.41712",
+    "2612.02456"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -407,10 +407,6 @@
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "paper",
       "title": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers"
@@ -1406,6 +1402,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents"
     }
   ]
 }
