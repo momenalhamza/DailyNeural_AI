@@ -408,10 +408,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control"
-    },
-    {
-      "kind": "paper",
       "title": "What Improves During Pretraining? Tracking Knowledge Acquisition with Point-in-Time Models"
     },
     {
@@ -1393,6 +1389,10 @@
     {
       "kind": "paper",
       "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
