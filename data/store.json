@@ -407,10 +407,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "Creating AI value with enterprise context"
-    },
-    {
       "kind": "explain",
       "title": "Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis"
     },
@@ -1401,6 +1397,10 @@
     {
       "kind": "paper",
       "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
