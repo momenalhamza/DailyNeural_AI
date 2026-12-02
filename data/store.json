@@ -408,10 +408,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "Rethinking Neural Thickets Without Weight Perturbations"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1402,6 +1398,10 @@
     {
       "kind": "news",
       "title": "Building the next cognitive network"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
