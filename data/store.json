@@ -412,10 +412,6 @@
       "title": "Neural Network"
     },
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "paper",
       "title": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers"
     },
@@ -1398,6 +1394,10 @@
     {
       "kind": "news",
       "title": "Building the next cognitive network"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
