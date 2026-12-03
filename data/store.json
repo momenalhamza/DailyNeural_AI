@@ -404,13 +404,10 @@
     "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
     "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Probing Spatial State Representations in Visual Foundation Models"
-    },
     {
       "kind": "paper",
       "title": "An ODE-based Sampler for Discrete Diffusion Models"
@@ -1406,6 +1403,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "Rethinking governance for AI at scale"
     }
   ]
 }
