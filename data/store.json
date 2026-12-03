@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22343",
     "2610.22341",
     "2610.22340",
     "2610.22339",
@@ -249,7 +248,8 @@
     "2611.41712",
     "2612.02456",
     "2612.04361",
-    "2612.04357"
+    "2612.04357",
+    "2612.04353"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -407,10 +407,6 @@
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "From extreme weather to agricultural consequences with agentic AI"
-    },
     {
       "kind": "paper",
       "title": "world2vec: Mechanistic world models through latent dynamics learning"
@@ -1406,6 +1402,10 @@
     {
       "kind": "explain",
       "title": "Grounded Policy Learning for Computer Use Agents"
+    },
+    {
+      "kind": "paper",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
     }
   ]
 }
