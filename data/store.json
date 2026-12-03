@@ -409,10 +409,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Adaptive Scenario Generation for KL-DRO Around a Learned Density Model"
-    },
-    {
-      "kind": "paper",
       "title": "Luggage re-identification: A study of strategies towards a real-world application"
     },
     {
@@ -1406,6 +1402,10 @@
     {
       "kind": "paper",
       "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
