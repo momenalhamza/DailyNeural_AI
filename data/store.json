@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22341",
     "2610.22340",
     "2610.22339",
     "2610.22336",
@@ -249,7 +248,8 @@
     "2612.02456",
     "2612.04361",
     "2612.04357",
-    "2612.04353"
+    "2612.04353",
+    "2612.04348"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -408,10 +408,6 @@
     "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "An ODE-based Sampler for Discrete Diffusion Models"
-    },
     {
       "kind": "explain",
       "title": "Difficulty Calibration Across Time for Membership Inference in Diffusion Models"
@@ -1407,6 +1403,10 @@
     {
       "kind": "news",
       "title": "Rethinking governance for AI at scale"
+    },
+    {
+      "kind": "explain",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts"
     }
   ]
 }
