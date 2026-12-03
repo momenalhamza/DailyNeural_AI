@@ -408,10 +408,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "world2vec: Mechanistic world models through latent dynamics learning"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1406,6 +1402,10 @@
     {
       "kind": "paper",
       "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
