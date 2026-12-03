@@ -408,10 +408,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "paper",
       "title": "Probing Spatial State Representations in Visual Foundation Models"
     },
@@ -1402,6 +1398,10 @@
     {
       "kind": "paper",
       "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
