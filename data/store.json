@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22340",
     "2610.22339",
     "2610.22336",
     "2610.22333",
@@ -249,7 +248,8 @@
     "2612.04361",
     "2612.04357",
     "2612.04353",
-    "2612.04348"
+    "2612.04348",
+    "2612.06322"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -408,10 +408,6 @@
     "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "Difficulty Calibration Across Time for Membership Inference in Diffusion Models"
-    },
     {
       "kind": "paper",
       "title": "TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races"
@@ -1407,6 +1403,10 @@
     {
       "kind": "explain",
       "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts"
+    },
+    {
+      "kind": "paper",
+      "title": "Agentic Geometric Perception"
     }
   ]
 }
