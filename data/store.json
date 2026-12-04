@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22339",
     "2610.22336",
     "2610.22333",
     "2610.22331",
@@ -249,7 +248,8 @@
     "2612.04357",
     "2612.04353",
     "2612.04348",
-    "2612.06322"
+    "2612.06322",
+    "2612.06319"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -409,10 +409,6 @@
     "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder"
-    },
     {
       "kind": "paper",
       "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins"
@@ -1408,6 +1404,10 @@
     {
       "kind": "news",
       "title": "Building for two complementary modes of AI work"
+    },
+    {
+      "kind": "paper",
+      "title": "Learning to Learn Experiential Knowledge"
     }
   ]
 }
