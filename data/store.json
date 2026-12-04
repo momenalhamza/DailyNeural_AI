@@ -405,13 +405,10 @@
     "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
     "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races"
-    },
     {
       "kind": "explain",
       "title": "When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder"
@@ -1407,6 +1404,10 @@
     {
       "kind": "paper",
       "title": "Agentic Geometric Perception"
+    },
+    {
+      "kind": "news",
+      "title": "Building for two complementary modes of AI work"
     }
   ]
 }
