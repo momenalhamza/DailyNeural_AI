@@ -410,10 +410,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "Multistatic ISAC with Deep Learning-Based Clutter Suppression for 5G and Beyond"
-    },
-    {
       "kind": "paper",
       "title": "VeriCUA: Verification as Agentic Exploration for Computer-Using Agents"
     },
@@ -1408,6 +1404,10 @@
     {
       "kind": "paper",
       "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
