@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.22328",
     "2610.23854",
     "2610.23847",
     "2610.23845",
@@ -249,7 +248,8 @@
     "2612.06318",
     "2612.06312",
     "2612.06311",
-    "2612.06308"
+    "2612.06308",
+    "2612.06309"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -410,10 +410,6 @@
     "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents"
-    },
     {
       "kind": "paper",
       "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models"
@@ -1409,6 +1405,10 @@
     {
       "kind": "news",
       "title": "Securing the enterprise with AI detection and response"
+    },
+    {
+      "kind": "explain",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width"
     }
   ]
 }
