@@ -406,13 +406,10 @@
     "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "VeriCUA: Verification as Agentic Exploration for Computer-Using Agents"
-    },
     {
       "kind": "paper",
       "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents"
@@ -1408,6 +1405,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "Securing the enterprise with AI detection and response"
     }
   ]
 }
