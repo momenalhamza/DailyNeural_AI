@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.23831",
     "2610.26863",
     "2610.26860",
     "2610.26856",
@@ -249,7 +248,8 @@
     "2612.06305",
     "2612.06304",
     "2612.06303",
-    "2612.06302"
+    "2612.06302",
+    "2612.06298"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -410,10 +410,6 @@
     "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Hierarchical World Models with Implicit Dynamics"
-    },
     {
       "kind": "paper",
       "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory"
@@ -1409,6 +1405,10 @@
     {
       "kind": "paper",
       "title": "Self-Reinforcing Creativity in Diffusion Generative Models"
+    },
+    {
+      "kind": "paper",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator"
     }
   ]
 }
