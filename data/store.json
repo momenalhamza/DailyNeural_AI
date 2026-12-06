@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.26863",
     "2610.26860",
     "2610.26856",
     "2610.26852",
@@ -249,7 +248,8 @@
     "2612.06304",
     "2612.06303",
     "2612.06302",
-    "2612.06298"
+    "2612.06298",
+    "2612.06297"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -411,10 +411,6 @@
     "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Counting on Dummies: Privacy Amplification with Observable Counts and Truncated Batches"
-    },
     {
       "kind": "explain",
       "title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations"
@@ -1410,6 +1406,10 @@
     {
       "kind": "news",
       "title": "Raising the stakes for enterprise networks with AI modernization"
+    },
+    {
+      "kind": "explain",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos"
     }
   ]
 }
