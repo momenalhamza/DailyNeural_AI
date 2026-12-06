@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.26852",
     "2610.28632",
     "2610.28629",
     "2610.28628",
@@ -249,7 +248,8 @@
     "2612.06298",
     "2612.06297",
     "2612.06293",
-    "2612.06289"
+    "2612.06289",
+    "2612.06285"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -411,10 +411,6 @@
     "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "news",
       "title": "How “reverse game theory” could keep AI agents in check"
@@ -1410,6 +1406,10 @@
     {
       "kind": "paper",
       "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning"
+    },
+    {
+      "kind": "paper",
+      "title": "FireAnt: Efficient on-device agentic phone control"
     }
   ]
 }
