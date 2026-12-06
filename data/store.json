@@ -411,10 +411,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1409,6 +1405,10 @@
     {
       "kind": "paper",
       "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
