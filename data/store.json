@@ -407,13 +407,10 @@
     "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
     "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "paper",
       "title": "Counting on Dummies: Privacy Amplification with Observable Counts and Truncated Batches"
@@ -1409,6 +1406,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "Raising the stakes for enterprise networks with AI modernization"
     }
   ]
 }
