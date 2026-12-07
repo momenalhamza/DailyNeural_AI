@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.28629",
     "2610.28628",
     "2610.28626",
     "2610.28624",
@@ -249,7 +248,8 @@
     "2612.06293",
     "2612.06289",
     "2612.06285",
-    "2612.06281"
+    "2612.06281",
+    "2612.07984"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments"
-    },
     {
       "kind": "paper",
       "title": "Pretraining Data Scale Reverses the Muon-AdamW Fine-Tuning Gap"
@@ -1411,6 +1407,10 @@
     {
       "kind": "news",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
+    },
+    {
+      "kind": "paper",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible"
     }
   ]
 }
