@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.30122",
     "2610.31670",
     "2610.31667",
     "2610.31663",
@@ -249,7 +248,8 @@
     "2612.09817",
     "2612.09804",
     "2612.10972",
-    "2612.11716"
+    "2612.11716",
+    "2612.11717"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "GUILD: Guided Iterative Data Collection for Imitation Learning"
-    },
     {
       "kind": "paper",
       "title": "Suppressing Misaligned Behaviors in Language Models, Durably"
@@ -1411,6 +1407,10 @@
     {
       "kind": "explain",
       "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"
+    },
+    {
+      "kind": "paper",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
     }
   ]
 }
