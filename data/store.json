@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.30128",
     "2610.30125",
     "2610.30122",
     "2610.31670",
@@ -249,7 +248,8 @@
     "2612.07950",
     "2612.09235",
     "2612.09817",
-    "2612.09804"
+    "2612.09804",
+    "2612.10972"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Texas was the new epicenter of the AI data center buildout. That might be kaput."
-    },
     {
       "kind": "explain",
       "title": "Aligning Language Models with General Preferences: An Empirical Study of Direct Nash Optimization"
@@ -1411,6 +1407,10 @@
     {
       "kind": "paper",
       "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems"
+    },
+    {
+      "kind": "paper",
+      "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"
     }
   ]
 }
