@@ -413,10 +413,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "Aligning Language Models with General Preferences: An Empirical Study of Direct Nash Optimization"
-    },
-    {
       "kind": "paper",
       "title": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning"
     },
@@ -1411,6 +1407,10 @@
     {
       "kind": "paper",
       "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
