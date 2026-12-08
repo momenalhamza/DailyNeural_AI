@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.30125",
     "2610.30122",
     "2610.31670",
     "2610.31667",
@@ -249,7 +248,8 @@
     "2612.09235",
     "2612.09817",
     "2612.09804",
-    "2612.10972"
+    "2612.10972",
+    "2612.11716"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning"
-    },
     {
       "kind": "paper",
       "title": "GUILD: Guided Iterative Data Collection for Imitation Learning"
@@ -1411,6 +1407,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "explain",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"
     }
   ]
 }
