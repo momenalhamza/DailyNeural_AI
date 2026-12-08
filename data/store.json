@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.28623",
     "2610.30132",
     "2610.30128",
     "2610.30125",
@@ -249,7 +248,8 @@
     "2612.07984",
     "2612.07980",
     "2612.07950",
-    "2612.09235"
+    "2612.09235",
+    "2612.09817"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1411,6 +1407,10 @@
     {
       "kind": "paper",
       "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus"
+    },
+    {
+      "kind": "paper",
+      "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement"
     }
   ]
 }
