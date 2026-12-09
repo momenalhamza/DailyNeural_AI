@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31663",
     "2610.31662",
     "2610.31659",
     "2610.31657",
@@ -249,7 +248,8 @@
     "2612.11716",
     "2612.11717",
     "2612.11711",
-    "2612.11710"
+    "2612.11710",
+    "2612.11704"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1411,6 +1407,10 @@
     {
       "kind": "paper",
       "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"
+    },
+    {
+      "kind": "paper",
+      "title": "Data-Aware Inductive Miner (Extended Version)"
     }
   ]
 }
