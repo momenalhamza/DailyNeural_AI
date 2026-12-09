@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31659",
     "2610.31657",
     "2610.31656",
     "2610.31650",
@@ -249,7 +248,8 @@
     "2612.11711",
     "2612.11710",
     "2612.11704",
-    "2612.12374"
+    "2612.12374",
+    "2612.13581"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -412,10 +412,6 @@
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Securing the agentic enterprise with data lineage"
-    },
     {
       "kind": "explain",
       "title": "FlowReconBench: Accuracy, calibration and cost of learned and classical flow reconstruction from sparse sensors"
@@ -1411,6 +1407,10 @@
     {
       "kind": "paper",
       "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation"
+    },
+    {
+      "kind": "paper",
+      "title": "Label noise improves implicit regularization in linear networks for matrix sensing"
     }
   ]
 }
