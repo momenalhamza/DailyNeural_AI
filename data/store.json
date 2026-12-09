@@ -409,13 +409,10 @@
     "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
     "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "FlowReconBench: Accuracy, calibration and cost of learned and classical flow reconstruction from sparse sensors"
-    },
     {
       "kind": "paper",
       "title": "BEAKER: An Expert-Curated Benchmark for Embodied Brains in Self-Driving Chemical Laboratories"
@@ -1411,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "Label noise improves implicit regularization in linear networks for matrix sensing"
+    },
+    {
+      "kind": "news",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
     }
   ]
 }
