@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31656",
     "2610.31650",
     "2610.31646",
     "2610.31642",
@@ -249,7 +248,8 @@
     "2612.11704",
     "2612.12374",
     "2612.13581",
-    "2612.13684"
+    "2612.13684",
+    "2612.13678"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -413,10 +413,6 @@
     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research"
-    },
     {
       "kind": "paper",
       "title": "Perceptive Humanoid Motion from Simulation"
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
+    },
+    {
+      "kind": "paper",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"
     }
   ]
 }
