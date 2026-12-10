@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31639",
     "2610.31633",
     "2610.31624",
     "2610.31616",
@@ -249,7 +248,8 @@
     "2612.13678",
     "2612.15347",
     "2612.15491",
-    "2612.15488"
+    "2612.15488",
+    "2612.15487"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -413,10 +413,6 @@
     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "XStack: A Benchmark for ML Repo Migration"
-    },
     {
       "kind": "paper",
       "title": "Same Behavior, Different Mechanism: What Finite Experiments Can Certify About Integrated Information"
@@ -1412,6 +1408,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim"
     }
   ]
 }
