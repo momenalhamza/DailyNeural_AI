@@ -415,10 +415,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Scientist World: Grow a Research World for AI-Scientists"
-    },
-    {
-      "kind": "paper",
       "title": "XStack: A Benchmark for ML Repo Migration"
     },
     {
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "On the science of autonomous research and discovery I"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
