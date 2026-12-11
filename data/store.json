@@ -414,10 +414,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future."
-    },
-    {
       "kind": "explain",
       "title": "Unpacking the Compute Efficiency of Strong-to-Weak OPD against GRPO"
     },
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
