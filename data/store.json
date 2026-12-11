@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31624",
     "2610.31616",
     "2610.31612",
     "2610.31606",
@@ -249,7 +248,8 @@
     "2612.15491",
     "2612.15488",
     "2612.15487",
-    "2612.15475"
+    "2612.15475",
+    "2612.16129"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -413,10 +413,6 @@
     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "Towards interpreting any residual stream direction by scaling activation inversion"
-    },
     {
       "kind": "paper",
       "title": "Adversarial Training with Large Step Sizes: Implicit Bias, Optimization, and Sharpness"
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies"
+    },
+    {
+      "kind": "paper",
+      "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs"
     }
   ]
 }
