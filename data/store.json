@@ -414,10 +414,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "Unpacking the Compute Efficiency of Strong-to-Weak OPD against GRPO"
-    },
-    {
       "kind": "paper",
       "title": "ReproBridge: Building Reproducibility into ML Research Artifacts"
     },
@@ -1408,6 +1404,10 @@
     {
       "kind": "paper",
       "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
