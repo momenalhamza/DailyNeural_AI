@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.31612",
     "2610.31606",
     "2610.31594",
     "2610.31593",
@@ -249,7 +248,8 @@
     "2612.15487",
     "2612.15475",
     "2612.16129",
-    "2612.17347"
+    "2612.17347",
+    "2612.17344"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -413,10 +413,6 @@
     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
+    },
+    {
+      "kind": "paper",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
     }
   ]
 }
