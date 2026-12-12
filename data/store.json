@@ -414,10 +414,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "news",
       "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test"
     },
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
