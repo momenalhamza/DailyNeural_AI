@@ -414,10 +414,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
