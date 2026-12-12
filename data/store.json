@@ -414,10 +414,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "Here’s who is falling in line for Trump’s “Super Intelligence” loyalty test"
-    },
-    {
       "kind": "explain",
       "title": "MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue"
     },
@@ -1408,6 +1404,10 @@
     {
       "kind": "paper",
       "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
