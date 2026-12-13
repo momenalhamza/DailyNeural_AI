@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.35862",
     "2610.35856",
     "2610.35847",
     "2610.37668",
@@ -249,7 +248,8 @@
     "2612.17319",
     "2612.17314",
     "2612.17312",
-    "2612.17306"
+    "2612.17306",
+    "2612.17303"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -414,10 +414,6 @@
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "FlowMoP: Stochastic Multi-Person Motion Prediction"
-    },
     {
       "kind": "paper",
       "title": "Graded convolutional networks: scale invariance without the scale and robustness to unknown blur"
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts"
+    },
+    {
+      "kind": "paper",
+      "title": "Random Splits Overstate Knowledge Tracing"
     }
   ]
 }
