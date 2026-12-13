@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.35856",
     "2610.35847",
     "2610.37668",
     "2610.37666",
@@ -249,7 +248,8 @@
     "2612.17314",
     "2612.17312",
     "2612.17306",
-    "2612.17303"
+    "2612.17303",
+    "2612.17285"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -414,10 +414,6 @@
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "On the Reliability of Majority-Vote Pseudo-Labels in Test-Time Reinforcement Learning"
-    },
     {
       "kind": "paper",
       "title": "Sampling Is Not Curiosity: Why LLM Agents Should Investigate"
@@ -1413,6 +1409,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "explain",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators"
     }
   ]
 }
