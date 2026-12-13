@@ -416,10 +416,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Graded convolutional networks: scale invariance without the scale and robustness to unknown blur"
-    },
-    {
-      "kind": "paper",
       "title": "On the Reliability of Majority-Vote Pseudo-Labels in Test-Time Reinforcement Learning"
     },
     {
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "Random Splits Overstate Knowledge Tracing"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
