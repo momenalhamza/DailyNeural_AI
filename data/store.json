@@ -415,10 +415,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "The backlash about data centers might really just be about electricity"
-    },
-    {
       "kind": "explain",
       "title": "Kolmogorov-Chapman Maps: Trajectory-Free Learning for Simulating Molecular Dynamics"
     },
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
