@@ -416,10 +416,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels"
-    },
-    {
-      "kind": "paper",
       "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents"
     },
     {
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
