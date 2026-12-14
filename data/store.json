@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.37658",
     "2610.37657",
     "2610.37656",
     "2610.37655",
@@ -249,7 +248,8 @@
     "2612.17285",
     "2612.17284",
     "2612.17277",
-    "2612.18514"
+    "2612.18514",
+    "2612.19037"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -414,10 +414,6 @@
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "news",
       "title": "The backlash about data centers might really just be about electricity"
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals"
+    },
+    {
+      "kind": "paper",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
     }
   ]
 }
