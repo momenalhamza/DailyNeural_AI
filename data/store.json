@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.37648",
     "2610.37647",
     "2610.37631",
     "2610.40654",
@@ -249,7 +248,8 @@
     "2612.19031",
     "2612.20965",
     "2612.22815",
-    "2612.22962"
+    "2612.22962",
+    "2612.22960"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -415,10 +415,6 @@
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "TorchCurves: Differentiable Parametric Curves"
-    },
     {
       "kind": "paper",
       "title": "AutoScaffold: AI-Guided Scaffolding for Reinforcement Learning of Language Models"
@@ -1414,6 +1410,10 @@
     {
       "kind": "explain",
       "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"
+    },
+    {
+      "kind": "explain",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis"
     }
   ]
 }
