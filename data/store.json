@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.37649",
     "2610.37648",
     "2610.37647",
     "2610.37631",
@@ -249,7 +248,8 @@
     "2612.19034",
     "2612.19031",
     "2612.20965",
-    "2612.22815"
+    "2612.22815",
+    "2612.22962"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -415,10 +415,6 @@
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Innovating with AI in the special chemicals industry"
-    },
     {
       "kind": "paper",
       "title": "TorchCurves: Differentiable Parametric Curves"
@@ -1414,6 +1410,10 @@
     {
       "kind": "news",
       "title": "AI taught robots to think. Now they need to learn to move."
+    },
+    {
+      "kind": "explain",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"
     }
   ]
 }
