@@ -415,10 +415,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "Toward Foundation Detection Models via Example-Based Grounding in EM-DETR"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1413,6 +1409,10 @@
     {
       "kind": "paper",
       "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
