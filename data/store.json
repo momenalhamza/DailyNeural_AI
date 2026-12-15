@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.37656",
     "2610.37655",
     "2610.37652",
     "2610.37649",
@@ -249,7 +248,8 @@
     "2612.17277",
     "2612.18514",
     "2612.19037",
-    "2612.19034"
+    "2612.19034",
+    "2612.19031"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -414,10 +414,6 @@
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents"
-    },
     {
       "kind": "paper",
       "title": "Vendi Anomaly Scores for Efficient and Accurate Anomaly Detection"
@@ -1413,6 +1409,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
     }
   ]
 }
