@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40641",
     "2610.40637",
     "2610.40636",
     "2610.40618",
@@ -249,7 +248,8 @@
     "2612.24876",
     "2612.25148",
     "2612.25144",
-    "2612.25139"
+    "2612.25139",
+    "2612.25135"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -417,10 +417,6 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1416,6 +1412,10 @@
     {
       "kind": "news",
       "title": "Modernizing enterprise infrastructure for AI"
+    },
+    {
+      "kind": "explain",
+      "title": "The Case for Machine Cognition"
     }
   ]
 }
