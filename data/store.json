@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40647",
     "2610.40644",
     "2610.40643",
     "2610.40641",
@@ -249,7 +248,8 @@
     "2612.22959",
     "2612.22953",
     "2612.24241",
-    "2612.24876"
+    "2612.24876",
+    "2612.25148"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -415,10 +415,6 @@
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1414,6 +1410,10 @@
     {
       "kind": "paper",
       "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage"
+    },
+    {
+      "kind": "paper",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
     }
   ]
 }
