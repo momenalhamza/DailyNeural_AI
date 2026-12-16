@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40618",
     "2610.40616",
     "2610.40613",
     "2610.40611",
@@ -249,7 +248,8 @@
     "2612.25139",
     "2612.25135",
     "2612.25133",
-    "2612.25128"
+    "2612.25128",
+    "2612.25122"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -417,10 +417,6 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?"
-    },
     {
       "kind": "paper",
       "title": "CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation"
@@ -1416,6 +1412,10 @@
     {
       "kind": "paper",
       "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
+    },
+    {
+      "kind": "paper",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
     }
   ]
 }
