@@ -417,10 +417,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime"
-    },
-    {
-      "kind": "paper",
       "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions"
     },
     {
@@ -1414,6 +1410,10 @@
     {
       "kind": "paper",
       "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
