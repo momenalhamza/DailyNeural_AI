@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40637",
     "2610.40636",
     "2610.40618",
     "2610.40616",
@@ -249,7 +248,8 @@
     "2612.25148",
     "2612.25144",
     "2612.25139",
-    "2612.25135"
+    "2612.25135",
+    "2612.25133"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -417,10 +417,6 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "paper",
       "title": "Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation"
@@ -1416,6 +1412,10 @@
     {
       "kind": "explain",
       "title": "The Case for Machine Cognition"
+    },
+    {
+      "kind": "paper",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions"
     }
   ]
 }
