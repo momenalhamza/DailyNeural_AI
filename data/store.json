@@ -417,10 +417,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents"
-    },
-    {
-      "kind": "paper",
       "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows"
     },
     {
@@ -1406,6 +1402,10 @@
     {
       "kind": "paper",
       "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
