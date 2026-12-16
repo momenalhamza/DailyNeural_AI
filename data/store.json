@@ -413,13 +413,10 @@
     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "Unbundling Multimodal Vision Encoding"
-    },
     {
       "kind": "paper",
       "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research"
@@ -1415,6 +1412,10 @@
     {
       "kind": "news",
       "title": "Bots have taken over the internet. The data confirms it"
+    },
+    {
+      "kind": "news",
+      "title": "Modernizing enterprise infrastructure for AI"
     }
   ]
 }
