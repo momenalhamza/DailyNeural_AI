@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.37631",
     "2610.40654",
     "2610.40649",
     "2610.40647",
@@ -249,7 +248,8 @@
     "2612.22815",
     "2612.22962",
     "2612.22960",
-    "2612.22959"
+    "2612.22959",
+    "2612.22953"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -415,10 +415,6 @@
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations"
-    },
     {
       "kind": "paper",
       "title": "Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents"
@@ -1414,6 +1410,10 @@
     {
       "kind": "paper",
       "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+    },
+    {
+      "kind": "paper",
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
     }
   ]
 }
