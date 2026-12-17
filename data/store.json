@@ -414,13 +414,10 @@
     "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility"
-    },
     {
       "kind": "explain",
       "title": "Classical Energies Learn to Reason 1,000x Faster than Looped Models"
@@ -1416,6 +1413,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "These 10 charts show what changed in AI in 2026"
     }
   ]
 }
