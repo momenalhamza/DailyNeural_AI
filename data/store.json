@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40616",
     "2610.40613",
     "2610.40611",
     "2610.40589",
@@ -249,7 +248,8 @@
     "2612.25135",
     "2612.25133",
     "2612.25128",
-    "2612.25122"
+    "2612.25122",
+    "2612.25112"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -417,10 +417,6 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation"
-    },
     {
       "kind": "explain",
       "title": "Linking Rapid Learning to Compositional Structure in Neural Networks: Evidence from Additive Analogies in Meta-Learned Parameter Spaces"
@@ -1416,6 +1412,10 @@
     {
       "kind": "paper",
       "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
+    },
+    {
+      "kind": "paper",
+      "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
     }
   ]
 }
