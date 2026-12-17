@@ -418,10 +418,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "news",
       "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility"
     },
@@ -1412,6 +1408,10 @@
     {
       "kind": "paper",
       "title": "Sampling a Language Model by Perturbing Its Weights"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
