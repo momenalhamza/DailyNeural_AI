@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40589",
     "2610.40588",
     "2610.40586",
     "2610.40578",
@@ -249,7 +248,8 @@
     "2612.25122",
     "2612.25112",
     "2612.27231",
-    "2612.27227"
+    "2612.27227",
+    "2612.27226"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -418,10 +418,6 @@
     "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "Classical Energies Learn to Reason 1,000x Faster than Looped Models"
-    },
     {
       "kind": "paper",
       "title": "Quantifying structural stability of transparent models for general insurance pricing"
@@ -1417,6 +1413,10 @@
     {
       "kind": "news",
       "title": "These 10 charts show what changed in AI in 2026"
+    },
+    {
+      "kind": "explain",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
     }
   ]
 }
