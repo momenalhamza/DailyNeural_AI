@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.40611",
     "2610.40589",
     "2610.40588",
     "2610.40586",
@@ -249,7 +248,8 @@
     "2612.25128",
     "2612.25122",
     "2612.25112",
-    "2612.27231"
+    "2612.27231",
+    "2612.27227"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -417,10 +417,6 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Sketching Language Models for Context Attribution"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1416,6 +1412,10 @@
     {
       "kind": "explain",
       "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
+    },
+    {
+      "kind": "paper",
+      "title": "Sampling a Language Model by Perturbing Its Weights"
     }
   ]
 }
