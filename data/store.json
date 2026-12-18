@@ -420,10 +420,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "paper",
       "title": "Goal Encoding in LLMs"
     },
@@ -1418,6 +1414,10 @@
     {
       "kind": "paper",
       "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
