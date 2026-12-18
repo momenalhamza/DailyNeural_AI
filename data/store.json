@@ -415,13 +415,10 @@
     "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "FLEX-LBP: Learning Local Binary Patterns with Exact Binary Inference for Texture Classification"
-    },
     {
       "kind": "paper",
       "title": "Consistent Video-to-Video Translation via Explicit Correspondences"
@@ -1417,6 +1414,10 @@
     {
       "kind": "paper",
       "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
+    },
+    {
+      "kind": "news",
+      "title": "Making data security an advantage in the AI era"
     }
   ]
 }
