@@ -421,10 +421,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Goal Encoding in LLMs"
-    },
-    {
-      "kind": "paper",
       "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon"
     },
     {
@@ -1414,6 +1410,10 @@
     {
       "kind": "paper",
       "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
