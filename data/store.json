@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.42149",
     "2610.42147",
     "2610.42146",
     "2610.42141",
@@ -249,7 +248,8 @@
     "2612.27220",
     "2612.27215",
     "2612.29447",
-    "2612.29444"
+    "2612.29444",
+    "2612.29437"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -420,10 +420,6 @@
     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM Outputs"
-    },
     {
       "kind": "paper",
       "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds"
@@ -1419,6 +1415,10 @@
     {
       "kind": "paper",
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
+    },
+    {
+      "kind": "paper",
+      "title": "Joint Discrete Diffusion"
     }
   ]
 }
