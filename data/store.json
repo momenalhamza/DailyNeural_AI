@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2610.42146",
     "2610.42141",
     "2610.42139",
     "2611.03647",
@@ -249,7 +248,8 @@
     "2612.29447",
     "2612.29444",
     "2612.29437",
-    "2612.29435"
+    "2612.29435",
+    "2612.29429"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -421,10 +421,6 @@
     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Building trustworthy AI by fencing it in, not predicting it"
-    },
     {
       "kind": "news",
       "title": "The open-source movement wants Jensen Huang back"
@@ -1420,6 +1416,10 @@
     {
       "kind": "explain",
       "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes"
+    },
+    {
+      "kind": "paper",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation"
     }
   ]
 }
