@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.03647",
     "2611.03648",
     "2611.03641",
     "2611.03634",
@@ -249,7 +248,8 @@
     "2612.29435",
     "2612.29429",
     "2612.29424",
-    "2612.29421"
+    "2612.29421",
+    "2612.29416"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "paper",
       "title": "Neural Dual Bounds: Valid-by-Construction JGLP Warm-Starts for MAP and Constrained MAP"
@@ -1421,6 +1417,10 @@
     {
       "kind": "explain",
       "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding"
+    },
+    {
+      "kind": "paper",
+      "title": "Executable annotations of SAE features"
     }
   ]
 }
