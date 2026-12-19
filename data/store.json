@@ -418,13 +418,10 @@
     "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots"
-    },
     {
       "kind": "paper",
       "title": "BAL: Bidirectional Autoregression in Latent Space for Learning Human Movement Representations"
@@ -1420,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation"
+    },
+    {
+      "kind": "news",
+      "title": "Fraud prevention as a catalyst for growth"
     }
   ]
 }
