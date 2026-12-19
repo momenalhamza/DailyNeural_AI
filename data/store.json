@@ -417,13 +417,10 @@
     "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
     "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds"
-    },
     {
       "kind": "paper",
       "title": "Pairing AIS with RF: Analysis of a Markovian Approach for Maritime Data Fusion"
@@ -1419,6 +1416,10 @@
     {
       "kind": "paper",
       "title": "Joint Discrete Diffusion"
+    },
+    {
+      "kind": "news",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves"
     }
   ]
 }
