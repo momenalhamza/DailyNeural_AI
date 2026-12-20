@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.03634",
     "2611.03633",
     "2611.03627",
     "2611.05377",
@@ -249,7 +248,8 @@
     "2612.29421",
     "2612.29416",
     "2612.29415",
-    "2612.29411"
+    "2612.29411",
+    "2612.29410"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "news",
       "title": "Research Reports"
@@ -1421,6 +1417,10 @@
     {
       "kind": "explain",
       "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation"
+    },
+    {
+      "kind": "paper",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation"
     }
   ]
 }
