@@ -423,10 +423,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "Research Reports"
-    },
-    {
       "kind": "explain",
       "title": "ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization"
     },
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
