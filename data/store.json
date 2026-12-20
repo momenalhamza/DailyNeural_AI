@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.05377",
     "2611.05376",
     "2611.05373",
     "2611.05372",
@@ -249,7 +248,8 @@
     "2612.29411",
     "2612.29410",
     "2612.29405",
-    "2612.29403"
+    "2612.29403",
+    "2612.29399"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "How VLMs Plan What's Next"
-    },
     {
       "kind": "paper",
       "title": "Hyperlyve: Parallelized Enumeration and Exact Lyapunov Stability Certification for Deep ReLU Networks"
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
+    },
+    {
+      "kind": "explain",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness"
     }
   ]
 }
