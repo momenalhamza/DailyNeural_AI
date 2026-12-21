@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.05358",
     "2611.06914",
     "2611.06912",
     "2611.06911",
@@ -249,7 +248,8 @@
     "2612.29398",
     "2612.31361",
     "2612.31360",
-    "2612.31356"
+    "2612.31356",
+    "2612.31348"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "StringQFT: A Multiuse Textbook Resource for AI-Assisted Theoretical Physics"
-    },
     {
       "kind": "paper",
       "title": "An inexact stochastic variance-reduced gradient method for constrained convex finite-sum optimization"
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "Optimal Sequential Calibration"
+    },
+    {
+      "kind": "paper",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts"
     }
   ]
 }
