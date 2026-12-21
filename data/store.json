@@ -424,10 +424,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent"
-    },
-    {
-      "kind": "paper",
       "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching"
     },
     {
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
