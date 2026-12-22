@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.06912",
     "2611.06911",
     "2611.06910",
     "2611.06908",
@@ -249,7 +248,8 @@
     "2612.31360",
     "2612.31356",
     "2612.31348",
-    "2612.31345"
+    "2612.31345",
+    "2612.31335"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?"
-    },
     {
       "kind": "paper",
       "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution"
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
+    },
+    {
+      "kind": "paper",
+      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall"
     }
   ]
 }
