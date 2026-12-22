@@ -419,13 +419,10 @@
     "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "This smell startup says its AI nose is as good as a human’s"
-    },
     {
       "kind": "explain",
       "title": "Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market Concentration in the AI Ecosystem"
@@ -1421,6 +1418,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "AI in science: 5 existential questions, answered"
     }
   ]
 }
