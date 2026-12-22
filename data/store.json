@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.08483",
     "2611.08478",
     "2611.08472",
     "2611.08469",
@@ -249,7 +248,8 @@
     "2612.35528",
     "2612.35527",
     "2612.35519",
-    "2612.35501"
+    "2612.35501",
+    "2612.35488"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -423,10 +423,6 @@
     "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation"
-    },
     {
       "kind": "paper",
       "title": "Equivariant Modeling with Polynomial Features via Minimal Homogeneous Generators"
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"
+    },
+    {
+      "kind": "paper",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch"
     }
   ]
 }
