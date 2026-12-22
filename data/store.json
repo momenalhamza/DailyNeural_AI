@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.06910",
     "2611.06908",
     "2611.08487",
     "2611.08483",
@@ -249,7 +248,8 @@
     "2612.31348",
     "2612.31345",
     "2612.31335",
-    "2612.35528"
+    "2612.35528",
+    "2612.35527"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -422,10 +422,6 @@
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Knowing What You Know: A Trait Theory of Reviewer Value in Human-AI Cognitive Systems"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1421,6 +1417,10 @@
     {
       "kind": "explain",
       "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+    },
+    {
+      "kind": "paper",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"
     }
   ]
 }
