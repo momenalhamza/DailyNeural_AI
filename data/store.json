@@ -423,10 +423,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "news",
       "title": "This smell startup says its AI nose is as good as a human’s"
     },
@@ -1421,6 +1417,10 @@
     {
       "kind": "paper",
       "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
