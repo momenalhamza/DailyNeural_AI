@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.08478",
     "2611.08472",
     "2611.08469",
     "2611.08465",
@@ -249,7 +248,8 @@
     "2612.35527",
     "2612.35519",
     "2612.35501",
-    "2612.35488"
+    "2612.35488",
+    "2612.37744"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -423,10 +423,6 @@
     "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "On Evaluating User Simulators for Interactive Agents"
-    },
     {
       "kind": "paper",
       "title": "RL Post-Training in Diffusion Transformers Is Activation Steering"
@@ -1422,6 +1418,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "explain",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
     }
   ]
 }
