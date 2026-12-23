@@ -420,13 +420,10 @@
     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
     "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "Building AI that can work across the enterprise"
-    },
     {
       "kind": "paper",
       "title": "PlayCraft: Designing Engaging Games from Agent Play Experience"
@@ -1422,6 +1419,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "news",
+      "title": "See the data behind our investigation of deaths at the border"
     }
   ]
 }
