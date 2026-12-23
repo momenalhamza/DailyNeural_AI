@@ -424,10 +424,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "Equivariant Modeling with Polynomial Features via Minimal Homogeneous Generators"
-    },
-    {
       "kind": "explain",
       "title": "On Evaluating User Simulators for Interactive Agents"
     },
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
