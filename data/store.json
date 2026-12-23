@@ -424,10 +424,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "news",
       "title": "Building AI that can work across the enterprise"
     },
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
