@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.08452",
     "2611.08445",
     "2611.08439",
     "2611.08438",
@@ -249,7 +248,8 @@
     "2612.37731",
     "2612.37726",
     "2612.37718",
-    "2612.39769"
+    "2612.39769",
+    "2612.39768"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -425,10 +425,6 @@
     "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1424,6 +1420,10 @@
     {
       "kind": "explain",
       "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
+    },
+    {
+      "kind": "paper",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
     }
   ]
 }
