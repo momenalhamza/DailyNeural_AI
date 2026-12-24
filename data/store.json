@@ -426,10 +426,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "news",
       "title": "The most misunderstood graph in AI just got a major update"
     },
@@ -1424,6 +1420,10 @@
     {
       "kind": "paper",
       "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
