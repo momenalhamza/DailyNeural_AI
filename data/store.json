@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "paper",
       "title": "ProtoDiffusion: Token-per-Layer Generative Modeling of Multi-Layer Images"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
