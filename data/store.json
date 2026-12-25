@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.09892",
     "2611.09891",
     "2611.09887",
     "2611.09882",
@@ -249,7 +248,8 @@
     "2612.39747",
     "2612.41455",
     "2612.41454",
-    "2612.41447"
+    "2612.41447",
+    "2612.41437"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "explain",
-      "title": "Represented but misread: Post-training changes how language models read out what they represent"
-    },
     {
       "kind": "paper",
       "title": "Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle Unsafe Inputs"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Strongly Language-Centric Causal World Models"
+    },
+    {
+      "kind": "paper",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
     }
   ]
 }
