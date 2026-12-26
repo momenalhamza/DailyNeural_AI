@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument"
-    },
-    {
       "kind": "paper",
       "title": "Optimal Linear Regression Without a Variance"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
