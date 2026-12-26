@@ -429,10 +429,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Optimal Linear Regression Without a Variance"
-    },
-    {
-      "kind": "paper",
       "title": "A Methodologically Rigorous Benchmark of Linear Regression,RNN, and LSTM for S&P 500 Forecasting:Identifying Sources of Performance Inflation in Financial DeepLearning"
     },
     {
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
