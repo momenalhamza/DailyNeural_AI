@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.12884",
     "2611.12880",
     "2611.12878",
     "2611.12872",
@@ -249,7 +248,8 @@
     "2612.41428",
     "2612.41423",
     "2612.41421",
-    "2612.41420"
+    "2612.41420",
+    "2612.41408"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates"
-    },
     {
       "kind": "paper",
       "title": "Physical regime changes expose formula misuse in large language models"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent"
+    },
+    {
+      "kind": "paper",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers"
     }
   ]
 }
