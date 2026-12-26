@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.10501",
     "2611.12884",
     "2611.12880",
     "2611.12878",
@@ -249,7 +248,8 @@
     "2612.41432",
     "2612.41428",
     "2612.41423",
-    "2612.41421"
+    "2612.41421",
+    "2612.41420"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "On the Complete Feature Set for ADHD Classification in Children and Adolescents Based on EEG Signals"
-    },
     {
       "kind": "paper",
       "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Learning to Trade Efficiently with Financial World Models"
+    },
+    {
+      "kind": "paper",
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent"
     }
   ]
 }
