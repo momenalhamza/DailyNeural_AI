@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.14519",
     "2611.14518",
     "2611.14516",
     "2611.14515",
@@ -249,7 +248,8 @@
     "2612.41406",
     "2612.41404",
     "2612.41400",
-    "2612.41397"
+    "2612.41397",
+    "2612.41392"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming"
-    },
     {
       "kind": "paper",
       "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
+    },
+    {
+      "kind": "explain",
+      "title": "Waterproof River: An AI Tutor for Waterproof"
     }
   ]
 }
