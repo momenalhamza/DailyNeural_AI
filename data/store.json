@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.12872",
     "2611.12871",
     "2611.14519",
     "2611.14518",
@@ -249,7 +248,8 @@
     "2612.41420",
     "2612.41408",
     "2612.41406",
-    "2612.41404"
+    "2612.41404",
+    "2612.41400"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "news",
       "title": "Raising the stakes for enterprise networks with AI modernization"
@@ -1426,6 +1422,10 @@
     {
       "kind": "explain",
       "title": "Distance based feature selection for microRNA-cancer classification"
+    },
+    {
+      "kind": "paper",
+      "title": "Improved Analysis of Stein Variational Gradient Descent"
     }
   ]
 }
