@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action"
-    },
-    {
       "kind": "paper",
       "title": "Let Vision-Language Models Generate Images through Their Representations"
     },
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "Improved Analysis of Stein Variational Gradient Descent"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
