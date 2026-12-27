@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "Raising the stakes for enterprise networks with AI modernization"
-    },
-    {
       "kind": "explain",
       "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Improved Analysis of Stein Variational Gradient Descent"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
