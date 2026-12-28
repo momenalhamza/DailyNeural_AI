@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.14511",
     "2611.14508",
     "2611.14505",
     "2611.14504",
@@ -249,7 +248,8 @@
     "2612.41391",
     "2612.41368",
     "2612.41344",
-    "2612.41338"
+    "2612.41338",
+    "2612.41334"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "news",
-      "title": "AI is straining America’s open records systems"
-    },
     {
       "kind": "paper",
       "title": "OmniAct: One Policy, One Million Embodiments"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps"
+    },
+    {
+      "kind": "explain",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"
     }
   ]
 }
