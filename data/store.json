@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.14515",
     "2611.14514",
     "2611.14511",
     "2611.14508",
@@ -249,7 +248,8 @@
     "2612.41397",
     "2612.41392",
     "2612.41391",
-    "2612.41368"
+    "2612.41368",
+    "2612.41344"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Within-task hazards of AI agents: unidentified by time-horizon curves, identified by repeated runs"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+    },
+    {
+      "kind": "paper",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support"
     }
   ]
 }
