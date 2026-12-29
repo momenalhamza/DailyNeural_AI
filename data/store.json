@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.14504",
     "2611.14493",
     "2611.14492",
     "2611.17334",
@@ -249,7 +248,8 @@
     "2612.41338",
     "2612.41334",
     "2612.41332",
-    "2612.41318"
+    "2612.41318",
+    "2612.41317"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "A Progressively Compensated Linear Indexer for Sparse Attention"
+    },
+    {
+      "kind": "paper",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
     }
   ]
 }
