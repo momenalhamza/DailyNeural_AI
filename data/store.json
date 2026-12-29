@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.14493",
     "2611.14492",
     "2611.17334",
     "2611.17332",
@@ -249,7 +248,8 @@
     "2612.41334",
     "2612.41332",
     "2612.41318",
-    "2612.41317"
+    "2612.41317",
+    "2612.41316"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
     {
       "kind": "paper",
       "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+    },
+    {
+      "kind": "paper",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers"
     }
   ]
 }
