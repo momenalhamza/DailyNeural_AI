@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.17329",
     "2611.17323",
     "2611.17316",
     "2611.17314",
@@ -249,7 +248,8 @@
     "2612.41316",
     "2612.41978",
     "2612.45391",
-    "2612.45387"
+    "2612.45387",
+    "2612.45385"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Can image generation help visual reasoning? An empirical study"
-    },
     {
       "kind": "paper",
       "title": "Attack Policy Selection can Mislead Monitor Evaluators"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
+    },
+    {
+      "kind": "paper",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"
     }
   ]
 }
