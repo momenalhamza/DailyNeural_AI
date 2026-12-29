@@ -429,10 +429,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
-    },
-    {
-      "kind": "paper",
       "title": "Tokenisation is not in APX"
     },
     {
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
