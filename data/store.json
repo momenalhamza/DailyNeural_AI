@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "concept",
-      "title": "Neural Network"
-    },
-    {
       "kind": "paper",
       "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
