@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.17334",
     "2611.17332",
     "2611.17329",
     "2611.17323",
@@ -249,7 +248,8 @@
     "2612.41318",
     "2612.41317",
     "2612.41316",
-    "2612.41978"
+    "2612.41978",
+    "2612.45391"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning"
-    },
     {
       "kind": "concept",
       "title": "Neural Network"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "How Programmable Is a Neural Network? A Theory of Sparse Weight Editing"
+    },
+    {
+      "kind": "paper",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
     }
   ]
 }
