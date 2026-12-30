@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.17309",
     "2611.17308",
     "2611.17303",
     "2611.17302",
@@ -249,7 +248,8 @@
     "2612.45376",
     "2612.45373",
     "2612.47187",
-    "2612.47176"
+    "2612.47176",
+    "2612.47173"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents"
-    },
     {
       "kind": "paper",
       "title": "Enhancing Maritime Domain Awareness using Latent Space Representations"
@@ -1426,6 +1422,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching"
     }
   ]
 }
