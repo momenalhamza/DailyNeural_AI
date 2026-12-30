@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "paper",
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems"
-    },
-    {
       "kind": "concept",
       "title": "Neural Network"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
