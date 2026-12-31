@@ -429,10 +429,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors"
-    },
-    {
-      "kind": "paper",
       "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"
     },
     {
@@ -1426,6 +1422,10 @@
     {
       "kind": "explain",
       "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
