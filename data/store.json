@@ -429,10 +429,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"
-    },
-    {
-      "kind": "paper",
       "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
     },
     {
@@ -1422,6 +1418,10 @@
     {
       "kind": "explain",
       "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
