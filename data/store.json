@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.17287",
     "2611.17280",
     "2611.17267",
     "2611.18563",
@@ -249,7 +248,8 @@
     "2612.47167",
     "2612.47164",
     "2612.49157",
-    "2612.49156"
+    "2612.49156",
+    "2612.49152"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom"
-    },
     {
       "kind": "paper",
       "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies"
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "In-context calibration enables universal motor decoding across individuals, tasks and species"
+    },
+    {
+      "kind": "explain",
+      "title": "Threat Protection Configuration for AI-Assisted Programming"
     }
   ]
 }
