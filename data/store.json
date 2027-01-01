@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "explain",
-      "title": "Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines"
-    },
-    {
       "kind": "paper",
       "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
