@@ -429,10 +429,6 @@
   "history": [
     {
       "kind": "paper",
-      "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events"
-    },
-    {
-      "kind": "paper",
       "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents"
     },
     {
@@ -1422,6 +1418,10 @@
     {
       "kind": "paper",
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     },
     {
       "kind": "concept",
