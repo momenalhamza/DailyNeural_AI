@@ -1,6 +1,5 @@
 {
   "papers": [
-    "2611.18562",
     "2611.18559",
     "2611.19218",
     "2611.21608",
@@ -249,7 +248,8 @@
     "2612.49149",
     "2612.49148",
     "2612.49145",
-    "2612.51184"
+    "2612.51184",
+    "2612.51164"
   ],
   "news": [
     "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
@@ -427,10 +427,6 @@
     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   ],
   "history": [
-    {
-      "kind": "paper",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents"
-    },
     {
       "kind": "paper",
       "title": "Put the World Back: Timestamps Matter in Time Series Reasoning"
@@ -1426,6 +1422,10 @@
     {
       "kind": "concept",
       "title": "Neural Network"
+    },
+    {
+      "kind": "paper",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators"
     }
   ]
 }
