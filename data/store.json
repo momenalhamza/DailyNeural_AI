@@ -428,10 +428,6 @@
   ],
   "history": [
     {
-      "kind": "news",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption"
-    },
-    {
       "kind": "explain",
       "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses"
     },
@@ -1426,6 +1422,10 @@
     {
       "kind": "paper",
       "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning"
+    },
+    {
+      "kind": "concept",
+      "title": "Neural Network"
     }
   ]
 }
